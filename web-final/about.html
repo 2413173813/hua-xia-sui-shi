@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="关于本站：项目简介、制作人员、页面清单与联系方式，可留言。">
+    <meta name="author" content="李长星">
+    <title>关于本站 · 华夏岁时</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">
+                <span class="logo-cn">华夏岁时</span>
+                <span class="logo-en">Hua Xia Sui Shi</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festival.html">节日起源</a></li>
+                <li><a href="poetry.html">诗词赏析</a></li>
+                <li><a href="gallery.html">影像馆</a></li>
+                <li><a href="about.html" class="active">关于本站</a></li>
+                <li><a href="project.html">项目介绍</a></li>
+                <li>
+                    <form class="nav-search" action="index.html" method="get">
+                        <input type="text" name="kw" placeholder="搜索节气 / 节日" aria-label="站内搜索">
+                        <button type="submit">搜索</button>
+                    </form>
+                </li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ==================== 页面标题区 ==================== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>关于本站</h1>
+            <p>一份期末作业，说说它是怎么来的、做到哪儿卡住了</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+            <a href="index.html">首页</a>
+            <span>关于本站</span>
+        </nav>
+    </div>
+
+
+    <div class="container">
+
+        <!-- ==================== 站点简介（左图右文） ==================== -->
+        <section class="about-intro" style="padding:20px 0 10px;">
+            <figure class="about-figure">
+                <img src="images/g5.jpg" alt="清明时节的乡野小径" loading="lazy">
+                <figcaption style="font-size:12px;color:#5C5C5C;text-align:center;margin-top:8px;">
+                    图 5　清明柳色（自绘插画）
+                </figcaption>
+            </figure>
+
+            <div class="about-text reveal">
+                <span class="tag">项 目 简 介</span>
+                <h2 class="section-title" style="margin-top:12px;">做这个站的理由</h2>
+                <p>
+                    这是 Web 前端开发课的期末作业。选题那天想起一件事：班上同学都晓得春节要贴春联、
+                    中秋要吃月饼，可问一句这些日子是怎么来的，多半答不上，我也不太答得上。
+                    那干脆自己先弄明白，再做成一个站——它起于观象授时，在唐宋的城里热闹起来，
+                    到今天还留在饭桌上。
+                </p>
+                <p>
+                    有几条是给自己定的规矩：只讲民俗和常识，传说点到为止、不往下编；说法有争议的地方，
+                    宁可补一句「学界未定」；诗都用公有领域的原文；图自己出；代码全用原生 HTML、CSS、JS，
+                    一个框架都不引——图的是老师能看清每一处布局是怎么搭的。
+                </p>
+                <p>
+                    返工最多的其实不是内容，是排版。第一版首屏遮罩太薄，白字压在雪景上根本读不出来；
+                    手机端幻灯片又挤成一团。前后改了十几遍，把遮罩叠了两层、把手机端的舞台改成竖的，
+                    才算能看。这些毛病现在都还看得见，只是没那么显眼了。
+                </p>
+            </div>
+        </section>
+
+
+        <!-- ==================== 制作人员 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">怎么做的</h2>
+            <p class="section-sub"></p>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card reveal">
+                <div class="team-avatar">选题</div>
+                <h3></h3>
+                <p class="team-role">选题与内容</p>
+                <p>查资料、定六个页面各写什么，把朱砂红加鎏金加宣纸米这套色定下来。写完读三遍，专挑像机翻的句子删掉。</p>
+            </div>
+
+            <div class="team-card reveal">
+                <div class="team-avatar">实现</div>
+                <h3></h3>
+                <p class="team-role">前端实现</p>
+                <p>六个页面的 HTML 骨架，Flex、Grid、float 三套布局，1024 / 768 / 480 三个断点，逐个页面在浏览器里量过宽度。</p>
+            </div>
+
+            <div class="team-card reveal">
+                <div class="team-avatar">素材</div>
+                <h3></h3>
+                <p class="team-role">素材与交互</p>
+                <p>插画出草图和调色，写灯箱、朝代筛选、表单校验、幻灯片翻页这些脚本，顺手把音频剪到十八秒。</p>
+            </div>
+        </div>
+
+
+        <!-- ==================== 页面清单表格 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">六个页面各管什么</h2>
+            <p class="section-sub">对着考核要求逐条核，缺哪条补哪条</p>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table">
+                <caption>表 3　站点页面清单</caption>
+                <colgroup>
+                    <col style="width:20%">
+                    <col style="width:20%">
+                    <col style="width:30%">
+                    <col style="width:30%">
+                </colgroup>
+                <thead>
+                    <tr>
+                        <th>页面文件</th>
+                        <th>页面标题</th>
+                        <th>核心功能</th>
+                        <th>主要技术点</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>index.html</td>
+                        <td>首页</td>
+                        <td>首屏、节气横条、三张卡片、节日表、音频、八页幻灯片、订阅表单</td>
+                        <td>Flex 布局、背景图 cover、标题逐字淡入、表单校验</td>
+                    </tr>
+                    <tr>
+                        <td>festival.html</td>
+                        <td>节日起源与习俗</td>
+                        <td>侧边目录、四节正文、习俗列表、节日对照表</td>
+                        <td>float 两栏加 clearfix、图片左右环绕、sticky 定位</td>
+                    </tr>
+                    <tr>
+                        <td>poetry.html</td>
+                        <td>诗词赏析</td>
+                        <td>竖排诗笺、按朝代筛、点卡片出赏析</td>
+                        <td>Grid 三列、writing-mode 竖排、原生 JS 回填数据</td>
+                    </tr>
+                    <tr>
+                        <td>gallery.html</td>
+                        <td>影像馆</td>
+                        <td>六图画墙、灯箱、自定义播放按钮、八页幻灯片</td>
+                        <td>hover 遮罩、自己写的灯箱、audio 标签加按钮控制</td>
+                    </tr>
+                    <tr>
+                        <td>about.html</td>
+                        <td>关于本站</td>
+                        <td>项目说明、分工卡、页面清单、留言表单</td>
+                        <td>Flex 图文、Grid 卡片、表单校验与列表追加</td>
+                    </tr>
+                    <tr>
+                        <td>project.html</td>
+                        <td>项目介绍</td>
+                        <td>演示视频、项目速览表、实现路线、目录树、踩坑记录、技术点清单</td>
+                        <td>video 标签与封面、pre 等宽排版、Grid 三栏卡、键值表</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- ==================== 留言表单 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">留句话</h2>
+            <p class="section-sub">哪个节日写错了、哪段读着别扭，都可以写在这儿</p>
+        </div>
+
+        <form class="form-card" id="messageForm" novalidate>
+            <div class="form-row required">
+                <label for="msgName">姓名</label>
+                <input type="text" id="msgName" placeholder="怎么称呼你">
+                <span class="form-error"></span>
+            </div>
+
+            <div class="form-row required">
+                <label for="msgEmail">邮箱</label>
+                <input type="email" id="msgEmail" placeholder="name@example.com">
+                <span class="form-error"></span>
+            </div>
+
+            <div class="form-row">
+                <label for="msgType">属于哪一类</label>
+                <select id="msgType">
+                    <option value="content">内容写错了</option>
+                    <option value="design">排版上的建议</option>
+                    <option value="tech">代码上的问题</option>
+                    <option value="other">别的</option>
+                </select>
+            </div>
+
+            <div class="form-row required">
+                <label for="msgText">要说的话</label>
+                <textarea id="msgText" placeholder="比如：重阳节的菊花酒，还能再讲讲来历……"></textarea>
+                <span class="form-error"></span>
+            </div>
+
+            <div class="form-row" style="text-align:center;margin-bottom:0;">
+                <button type="submit" class="btn btn-primary">提交</button>
+            </div>
+            <p class="form-tip">页面里演示一下校验和追加，不会真发到服务器。</p>
+        </form>
+
+        <div class="message-list" id="messageList">
+            <h3>留言板</h3>
+            <div class="message-item">
+                这儿还空着。
+                <small>站点 · 2026-12-01</small>
+            </div>
+        </div>
+
+
+        <!-- ==================== 联系方式 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">怎么找我</h2>
+            <p class="section-sub">作业相关的问题都行</p>
+        </div>
+
+        <div class="contact-box">
+            <div class="contact-item">
+                <strong>邮 箱</strong>
+                <a href="mailto:lchangxing@example.com">lchangxing@example.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>电 话</strong>
+                <a href="tel:13800000000">138-0000-0000</a>
+            </div>
+            <div class="contact-item">
+                <strong>源代码</strong>
+                <a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a>
+            </div>
+            <div class="contact-item">
+                <strong>在线预览</strong>
+                <a href="https://yourname.github.io/huaxia-suishi/" target="_blank" rel="noopener">GitHub Pages</a>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- ==================== 统一页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4>版权声明</h4>
+                <p>© 2026 华夏岁时 Hua Xia Sui Shi<br>保留所有权利。</p>
+                <p>文字为原创整理，诗词取公有领域作品，图片为本站原创插画，未经许可请勿商用。</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <p>姓名：李长星</p>
+                <p>班级：2026 级计算机科学与技术 18 班</p>
+                <p>分工：选题策划、页面设计、前端实现、素材绘制</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>邮箱：<a href="mailto:lchangxing@example.com">lchangxing@example.com</a></p>
+                <p>电话：<a href="tel:13800000000">138-0000-0000</a></p>
+                <p>项目地址：<a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a></p>
+                <h4 style="margin-top:16px;">站点地图</h4>
+                <ul class="footer-sitemap">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="festival.html">节日起源</a></li>
+                    <li><a href="poetry.html">诗词赏析</a></li>
+                    <li><a href="gallery.html">影像馆</a></li>
+                                        <li><a href="about.html">关于本站</a></li>
+                    <li><a href="project.html">项目介绍</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            本网站为 Web 前端开发课程期末考核作品，非商业用途，不使用任何第三方框架。站点根目录 ai.txt 收录全部生成提示词。
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="返回页面顶部">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

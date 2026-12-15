@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="项目介绍：作品演示视频、实现路线、目录结构与技术点清单。">
+    <meta name="author" content="李长星">
+    <title>项目介绍 · 华夏岁时</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">
+                <span class="logo-cn">华夏岁时</span>
+                <span class="logo-en">Hua Xia Sui Shi</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festival.html">节日起源</a></li>
+                <li><a href="poetry.html">诗词赏析</a></li>
+                <li><a href="gallery.html">影像馆</a></li>
+                <li><a href="about.html">关于本站</a></li>
+                <li><a href="project.html" class="active">项目介绍</a></li>
+                <li>
+                    <form class="nav-search" action="index.html" method="get">
+                        <input type="text" name="kw" placeholder="搜索节气 / 节日" aria-label="站内搜索">
+                        <button type="submit">搜索</button>
+                    </form>
+                </li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ==================== 页面标题区 ==================== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>项目介绍</h1>
+            <p>一个站怎么搭起来的：先看它跑一遍，再说思路和踩过的坑</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+            <a href="index.html">首页</a>
+            <span>项目介绍</span>
+        </nav>
+    </div>
+
+
+    <div class="container">
+
+        <!-- ==================== 演示视频 ==================== -->
+        <section class="video-block">
+            <div class="section-head">
+                <h2 class="section-title">先看它跑一遍</h2>
+                <p class="section-sub">七十五秒，屏幕上是本站的真实操作；旁白是 AI 合成的，不是我念的</p>
+            </div>
+
+            <div class="video-wrap">
+                <video controls preload="none" poster="images/poster.jpg" playsinline
+                       aria-label="华夏岁时 项目实现演示视频">
+                    <source src="video/demo.mp4" type="video/mp4">
+                    这台设备播不了 mp4，可以直接下载
+                    <a href="video/demo.mp4">video/demo.mp4</a> 观看。
+                </video>
+            </div>
+
+            <p class="video-note">
+                片子从首页开始，依次走过六个页面，中途点了筛选、灯箱和幻灯片翻页，都是现场操作。
+                解说词是我写的，声音由 AI 生成，没有配乐——故意留白，让页面自己的声音更清楚。
+            </p>
+        </section>
+
+
+        <!-- ==================== 速览 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">一张表看完</h2>
+            <p class="section-sub">要填表的时候，抄这几行就够</p>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data-table kv-table">
+                <caption>表 4　项目基本信息</caption>
+                <colgroup>
+                    <col style="width:22%">
+                    <col style="width:78%">
+                </colgroup>
+                <tbody>
+                    <tr>
+                        <td>站名 / 主题</td>
+                        <td>华夏岁时 · 中华传统节日科普（呼应“弘扬中国传统文化”）</td>
+                    </tr>
+                    <tr>
+                        <td>页面数量</td>
+                        <td>六个：index / festival / poetry / gallery / about / project</td>
+                    </tr>
+                    <tr>
+                        <td>技术栈</td>
+                        <td>原生 HTML5 + CSS3 + ES6，零框架、零 CDN、零外链</td>
+                    </tr>
+                    <tr>
+                        <td>素材</td>
+                        <td>12 张自绘插画、1 段 18 秒古琴音频、1 段 75 秒演示视频</td>
+                    </tr>
+                    <tr>
+                        <td>响应式</td>
+                        <td>1024 / 768 / 480 三档断点，手机端无横向滚动条</td>
+                    </tr>
+                    <tr>
+                        <td>体积</td>
+                        <td>压缩后约 12 MB（大头是视频），双击 index.html 即可离线打开</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- ==================== 实现路线 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">怎么一步步做出来的</h2>
+            <p class="section-sub">五步，第三步和第五步最费时间</p>
+        </div>
+
+        <ol class="ordered-list route-list">
+            <li><b>选题。</b>先定了“节日”这个角度，再翻资料确认哪些内容有据可查——能被《荆楚岁时记》《东京梦华录》这类书印证的才写，说不清的就不写。</li>
+            <li><b>搭骨架。</b>六个页面的文件名、导航顺序、页脚三栏先定死，写成一个模板，后面五个页面都是照着它往下长。</li>
+            <li><b>定视觉。</b>试过好几套配色，深绿配金太旧、纯红太吵，最后落在朱砂红、鎏金、宣纸米上。插画按这套色重画了一遍，前后改了三次。</li>
+            <li><b>写交互。</b>灯箱、筛选、表单校验、幻灯片翻页，一个一个写，写完就在浏览器里点一遍，坏哪儿记下来改哪儿。</li>
+            <li><b>自测。</b>拿 1440、1024、768、390 四种宽度挨个看，表格缩字、卡片并栏、导航折叠，都是这一步才调出来的。</li>
+        </ol>
+
+
+        <!-- ==================== 目录结构 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">文件怎么摆</h2>
+            <p class="section-sub">按类型分文件夹，根目录只放页面和说明</p>
+        </div>
+
+        <pre class="tree">华夏岁时/
+├── index.html              首页
+├── festival.html           节日起源与习俗
+├── poetry.html             诗词赏析
+├── gallery.html            影像馆（含幻灯片）
+├── about.html              关于本站
+├── project.html            项目介绍（本页，含演示视频）
+├── ai.txt                  全部生成提示词
+├── 交付说明与考核对照.md     提交前要看的那份
+├── css/  style.css         分区注释：重置 → 变量 → 布局 → 组件 → 响应式
+├── js/   main.js           交互：导航、灯箱、筛选、表单校验、音频、滚动淡入
+│         slides.js         幻灯片：8 页数据 + 渲染 + 翻页控制
+├── images/                 横幅、节日、食俗、诗笺、六张摄影风格插画、底纹、视频封面
+├── audio/ guqin.mp3        18 秒古琴示范音频
+└── video/ demo.mp4         75 秒项目实现演示视频（AI 配音）</pre>
+
+
+        <!-- ==================== 踩过的坑 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">三个坑，和最后怎么绕过去的</h2>
+            <p class="section-sub">这部分写给自己看，也算给后面做同类作业的人提个醒</p>
+        </div>
+
+        <div class="pit-grid">
+            <article class="pit-card">
+                <h3>一、首屏的字压不住</h3>
+                <p>水墨横幅本身颜色就杂，白字直接压上去，下半句基本看不清。加半透明黑底又像打补丁。
+                    最后叠两层：一层从上到下的线性渐变压住下半部，一层径向渐变把中间提亮，字就立住了。</p>
+            </article>
+
+            <article class="pit-card">
+                <h3>二、手机上幻灯片装不下</h3>
+                <p>桌面端 16:9 的舞台搬到 390 宽的屏幕上，四条要点直接被切掉两条。
+                    改成竖版 3:4，字号降一档、行距收紧，再量一遍高度，才刚好塞进去。</p>
+            </article>
+
+            <article class="pit-card">
+                <h3>三、滚动淡入把截图搞白了</h3>
+                <p>元素默认透明、滚动到才显形，结果整页截图全是空白，自查时白吓一跳。
+                    后来改成默认可见，只有脚本真的跑起来，才临时藏起来再淡入——脚本没跑，内容也还在。</p>
+            </article>
+        </div>
+
+
+        <!-- ==================== 技术点清单 ==================== -->
+        <div class="section-head">
+            <h2 class="section-title">考核要的技术点，落在哪儿</h2>
+            <p class="section-sub">每条都能在页面上找到实物，不是写在文档里凑数</p>
+        </div>
+
+        <ul class="dot-list tech-list">
+            <li><b>导航栏与超链接</b>：六个页面共用一套导航，页脚带站点地图，全站没有空链接。</li>
+            <li><b>图文与卡片</b>：首页左图右文、三张入口卡；hover 时图片放大、卡片描金边。</li>
+            <li><b>表格</b>：节日对照表、页面清单表、项目信息表，固定列宽 + 边框合并。</li>
+            <li><b>列表</b>：有序列表用于实现步骤，无序列表用于习俗和技术点。</li>
+            <li><b>表单控件</b>：文本框、邮箱、下拉、多行文本、复选框，全都有前端校验。</li>
+            <li><b>音频</b>：首页原生播放条，影像馆自绘按钮控制同一个音频。</li>
+            <li><b>视频</b>：本页的演示视频，mp4 封装，带封面与降级链接。</li>
+            <li><b>动画</b>：首屏标题逐字浮现、区块淡入、灯箱缩放。</li>
+            <li><b>布局</b>：Flex 排卡片与表单、float 做节日页两栏、Grid 排诗笺与分工卡。</li>
+            <li><b>盒模型 / 边框 / 背景</b>：卡片内边距与圆角、双层边框、宣纸底纹与水墨背景。</li>
+            <li><b>选择器</b>：类、ID、后代、子代、伪类（hover、focus）、伪元素（::before 画金线）都用到。</li>
+            <li><b>响应式</b>：三档断点，手机端导航折叠、舞台改竖版。</li>
+        </ul>
+
+        <p class="end-note">
+            做到这儿算是收尾了。站里的文字都是一句一句改过的，图是自己画的，代码每个区块上面都写了中文注释——
+            老师要查哪一处，直接按注释找就行。
+        </p>
+
+    </div>
+
+
+    <!-- ==================== 统一页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4>版权声明</h4>
+                <p>© 2026 华夏岁时 Hua Xia Sui Shi<br>保留所有权利。</p>
+                <p>文字为原创整理，诗词取公有领域作品，图片为本站原创插画，未经许可请勿商用。</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <p>姓名：李长星</p>
+                <p>班级：2026 级计算机科学与技术 18 班</p>
+                <p>分工：选题策划、页面设计、前端实现、素材绘制</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>邮箱：<a href="mailto:lchangxing@example.com">lchangxing@example.com</a></p>
+                <p>电话：<a href="tel:13800000000">138-0000-0000</a></p>
+                <p>项目地址：<a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a></p>
+                <h4 style="margin-top:16px;">站点地图</h4>
+                <ul class="footer-sitemap">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="festival.html">节日起源</a></li>
+                    <li><a href="poetry.html">诗词赏析</a></li>
+                    <li><a href="gallery.html">影像馆</a></li>
+                                        <li><a href="about.html">关于本站</a></li>
+                    <li><a href="project.html" class="active">项目介绍</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            本网站为 Web 前端开发课程期末考核作品，非商业用途，不使用任何第三方框架。站点根目录 ai.txt 收录全部生成提示词。
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="返回页面顶部">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

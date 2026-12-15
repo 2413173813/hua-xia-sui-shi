@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="图文影像馆：以水墨插画与自制幻灯片呈现岁时气象，含灯箱浏览与音频播放。">
+    <meta name="author" content="李长星">
+    <title>图文影像馆 · 华夏岁时</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">
+                <span class="logo-cn">华夏岁时</span>
+                <span class="logo-en">Hua Xia Sui Shi</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festival.html">节日起源</a></li>
+                <li><a href="poetry.html">诗词赏析</a></li>
+                <li><a href="gallery.html" class="active">影像馆</a></li>
+                <li><a href="about.html">关于本站</a></li>
+                <li><a href="project.html">项目介绍</a></li>
+                <li>
+                    <form class="nav-search" action="index.html" method="get">
+                        <input type="text" name="kw" placeholder="搜索节气 / 节日" aria-label="站内搜索">
+                        <button type="submit">搜索</button>
+                    </form>
+                </li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ==================== 页面标题区 ==================== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>六张画，一年</h1>
+            <p>雪、舟、灯、菊、柳、艾，各占一格</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+            <a href="index.html">首页</a>
+            <span>影像馆</span>
+        </nav>
+    </div>
+
+
+    <div class="container">
+
+        <!-- ==================== 自定义音频播放器 ==================== -->
+        <div class="audio-player">
+            <button class="audio-btn" id="audioBtn" aria-label="播放音频">播放</button>
+            <p>
+                <strong>古琴示范音频（十八秒）</strong><br>
+                左边按钮控制播放和暂停，声音文件放在 audio/guqin.mp3。没用自带的播放条，按钮是自己画的。
+            </p>
+            <!-- 隐藏原生控件，用自定义按钮控制 -->
+            <audio id="pageAudio" src="audio/guqin.mp3" preload="metadata" style="display:none;">
+            这台设备放不了 ，可以 <a href="audio/guqin.mp3">直接下载音频</a>。
+            </audio>
+        </div>
+
+
+        <!-- ==================== 图片瀑布区 ==================== -->
+        <div class="section-head" style="margin-top:20px;">
+            <h2 class="section-title">六个瞬间</h2>
+            <p class="section-sub">点图能放大，再点一下或者按 ESC 关掉</p>
+        </div>
+
+        <p style="max-width:860px;margin:0 auto 28px;font-size:14px;color:#5C5C5C;line-height:1.9;text-align:justify;">
+            六张按一年的顺序摆：清明的新柳，端午的艾草，然后是龙舟，再是上元的灯，往下来到重阳的菊酒，最后收在冬至的雪。
+            画的都不是最热闹那一刻，是热闹前后最静的片刻——门口的草、桌上的杯子、水里的灯影。
+            六张共用一套色板和一杆笔：朱砂红、鎏金、宣纸米，三色画完一整年，摆在一起能认出是同一只手。
+        </p>
+
+        <div class="waterfall">
+
+            <figure class="gallery-item" data-caption="雪落在城墙和角楼上。冬至前后，旧的一年到这儿就断了。">
+                <img src="images/g1.jpg" alt="雪中古城墙与角楼" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>雪中城墙</strong>
+                    <span>冬至 · 岁暮</span>
+                </div>
+            </figure>
+
+            <figure class="gallery-item" data-caption="鼓声一起，江面上的水花也跟着起来。端午这天比的是齐，不是快。">
+                <img src="images/g2.jpg" alt="龙舟竞渡" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>龙舟竞渡</strong>
+                    <span>端午 · 五月初五</span>
+                </div>
+            </figure>
+
+            <figure class="gallery-item" data-caption="长街上一排灯，灯影落进水里，人站在光边上。">
+                <img src="images/g3.jpg" alt="元宵灯会夜色" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>灯会夜色</strong>
+                    <span>元宵 · 正月十五</span>
+                </div>
+            </figure>
+
+            <figure class="gallery-item" data-caption="一壶酒，两只杯，满地落叶。重阳要登高，登不动的就在院里坐坐。">
+                <img src="images/g4.jpg" alt="秋日庭院菊花与酒" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>重阳菊酒</strong>
+                    <span>重阳 · 九月初九</span>
+                </div>
+            </figure>
+
+            <figure class="gallery-item" data-caption="柳枝刚绿，乡间土路上没什么人。清明出城，多半是这个天色。">
+                <img src="images/g5.jpg" alt="清明时节乡野柳色" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>清明柳色</strong>
+                    <span>清明 · 四月</span>
+                </div>
+            </figure>
+
+            <figure class="gallery-item" data-caption="门边挂着一把艾草，旁边垂着香囊。夏天进门头一件事，是先闻见这个味。">
+                <img src="images/g6.jpg" alt="端午门前的艾草与香囊" loading="lazy">
+                <div class="gallery-mask">
+                    <strong>端午艾草</strong>
+                    <span>端午 · 驱虫避疫</span>
+                </div>
+            </figure>
+
+        </div>
+
+
+        <!-- ==================== 作品演示（纯 HTML/CSS/JS 幻灯片） ==================== -->
+        <div class="section-head" id="ppt">
+            <h2 class="section-title">作品演示 · 八页</h2>
+            <p class="section-sub">制作这个网站所使用的选题，结构等过程</p>
+        </div>
+
+        <div class="deck" data-deck tabindex="0" aria-label="作品演示幻灯片"></div>
+
+        <p style="font-size:12px;color:#5C5C5C;text-align:center;margin-top:12px;">
+            八页依次讲：选题、结构、首页怎么排、四个子页面的布局、交互、配色与素材、没做好的地方。
+            不管它的话每六秒自己翻一页，动一下就停。
+        </p>
+
+
+        <!-- ==================== 折叠说明 ==================== -->
+        <details class="detail-block">
+            <summary>素材和版权，点开看</summary>
+            <p>
+                插画是这次作业的原创素材，先出草图，再统一调到「水墨 + 细金线」的笔法，
+                色只留三种，所以六张摆在一起不会各说各话。
+            </p>
+            <p>
+                音频是公有领域的古琴片段，剪了十八秒，只作演示用。幻灯片自己写的，没用模板。
+                整站是课程作业，不拿去卖。
+            </p>
+        </details>
+
+    </div>
+
+
+    <!-- ==================== 灯箱（默认隐藏） ==================== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大查看">
+        <button class="lightbox-close" aria-label="关闭">×</button>
+        <img src="images/banner.jpg" alt="放大查看的图片">
+        <p>说明文字</p>
+    </div>
+
+
+    <!-- ==================== 统一页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4>版权声明</h4>
+                <p>© 2026 华夏岁时 Hua Xia Sui Shi<br>保留所有权利。</p>
+                <p>图片为本站原创插画，音频为公有领域曲目片段，未经许可请勿商用。</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <p>姓名：李长星</p>
+                <p>班级：2026 级计算机科学与技术 18 班</p>
+                <p>分工：选题策划、页面设计、前端实现、素材绘制</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>邮箱：<a href="mailto:lchangxing@example.com">lchangxing@example.com</a></p>
+                <p>电话：<a href="tel:13800000000">138-0000-0000</a></p>
+                <p>项目地址：<a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a></p>
+                <h4 style="margin-top:16px;">站点地图</h4>
+                <ul class="footer-sitemap">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="festival.html">节日起源</a></li>
+                    <li><a href="poetry.html">诗词赏析</a></li>
+                    <li><a href="gallery.html">影像馆</a></li>
+                                        <li><a href="about.html">关于本站</a></li>
+                    <li><a href="project.html">项目介绍</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            本网站为 Web 前端开发课程期末考核作品，非商业用途，不使用任何第三方框架。站点根目录 ai.txt 收录全部生成提示词。
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="返回页面顶部">↑</button>
+
+    <script src="js/slides.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

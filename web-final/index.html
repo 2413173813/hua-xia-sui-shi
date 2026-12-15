@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="华夏岁时：用六个页面讲清节气和节日的来处，纯 HTML、CSS、JS 手写。">
+    <meta name="author" content="李长星">
+    <title>华夏岁时 · 岁时节令，中国人的时间刻度</title>
+    <!-- 全站统一样式 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航（六个页面完全一致） ==================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">
+                <span class="logo-cn">华夏岁时</span>
+                <span class="logo-en">Hua Xia Sui Shi</span>
+            </div>
+
+            <!-- 无序列表做导航，移动端折叠 -->
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="festival.html">节日起源</a></li>
+                <li><a href="poetry.html">诗词赏析</a></li>
+                <li><a href="gallery.html">影像馆</a></li>
+                <li><a href="about.html">关于本站</a></li>
+                <li><a href="project.html">项目介绍</a></li>
+                <!-- 导航内搜索表单 -->
+                <li>
+                    <form class="nav-search" action="index.html" method="get">
+                        <input type="text" name="kw" placeholder="搜索节气 / 节日" aria-label="站内搜索">
+                        <button type="submit">搜索</button>
+                    </form>
+                </li>
+            </ul>
+
+            <!-- 汉堡按钮：仅移动端显示 -->
+            <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ==================== 首屏 Banner ==================== -->
+    <section class="hero">
+        <div class="hero-inner">
+            <span class="hero-tag">弘 扬 中 华 优 秀 传 统 文 化</span>
+            <h1>华夏岁时</h1>
+            <p class="hero-sub">岁时节令 · 中国人的时间刻度</p>
+            <p class="hero-desc">
+                查节气资料的时候才知道，古人最早是拿一根杆子立在地上，
+                量正午影子的长短来定日子的：影子最长的这天是冬至，最短的是夏至。
+                一年被切成二十四段，种地的节奏就有了准头。再往后，
+                祭祀、吃食、走亲戚、看灯这些事又叠到那些日子上，才长成了过节。
+                这个站想把这条线捋一遍。
+            </p>
+            <div class="btn-group">
+                <a href="festival.html" class="btn btn-primary">从节日读起</a>
+                <a href="gallery.html" class="btn btn-ghost">看作品演示</a>
+            </div>
+        </div>
+        <!-- 向下滚动提示线 -->
+        <div class="hero-scroll" aria-hidden="true"></div>
+    </section>
+
+
+    <!-- ==================== 二十四节气横条 ==================== -->
+    <section class="solar">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">二十四节气 · 挑了八个</h2>
+                <p class="section-sub">立春开头，大寒收尾，走完正好一年</p>
+            </div>
+
+            <div class="solar-strip">
+                <div class="solar-item">
+                    <strong>立春</strong><em>2月4日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>清明</strong><em>4月5日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>立夏</strong><em>5月6日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>芒种</strong><em>6月6日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>立秋</strong><em>8月8日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>中秋</strong><em>农历八月十五</em>
+                </div>
+                <div class="solar-item">
+                    <strong>霜降</strong><em>10月23日前后</em>
+                </div>
+                <div class="solar-item">
+                    <strong>冬至</strong><em>12月22日前后</em>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 图文展示区（左图右文） ==================== -->
+    <section class="intro">
+        <div class="container intro-inner">
+
+            <!-- figure + figcaption：图片与图注成对出现 -->
+            <figure class="intro-figure">
+                <img src="images/food.jpg" alt="节日食俗：青花瓷盘中的饺子与月饼" loading="lazy">
+                <figcaption>图 1　饺子和月饼摆在同一张桌上，旁边一壶茶（自绘插画）</figcaption>
+            </figure>
+
+            <div class="intro-text reveal">
+                <span class="tag">缘 起</span>
+                <h2 class="section-title" style="margin-top:12px;">节气和节日，本来是两件事</h2>
+                <p>
+                    二十四节气最早跟过节没关系。它是一套农时工具，
+                    土圭量影、北斗定方位，把一年切成二十四段，告诉人什么时候下种、什么时候收。
+                    这套东西后来写进了历法，成了国家层面的时间制度。
+                </p>
+                <p>
+                    节日是另一条线。祭祀、吃食、走亲、看灯，一层一层叠在那些日子上头，才成了春节、元宵、清明、
+                    端午、七夕、中秋、重阳、冬至这一串。所以过节不只是歇一天。
+                    哪天下种，哪天吃新麦，哪天非得赶回家吃顿饭，都写在里头。
+                </p>
+
+                <!-- 有序列表：三个发展阶段 -->
+                <ol class="ordered-list">
+                    <li><b>先秦到汉：先服务农事。</b>观象授时，节气主要写在农书里，跟民俗还没混到一起。</li>
+                    <li><b>魏晋到唐宋：城里人开始讲究。</b>《荆楚岁时记》《东京梦华录》这类书里，几月几日吃什么、挂什么、玩什么，都记成了条目。</li>
+                    <li><b>明清到今天：铺到民间。</b>节俗传遍各地，也进了非遗名录。今天的过法改了不少，吃食和团聚这两样倒是没断。</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 三张卡片：导向子页面 ==================== -->
+    <section class="cards">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">三条进去的路</h2>
+                <p class="section-sub">想先看哪儿，就从哪儿进</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card reveal">
+                    <div class="card-media">
+                        <img src="images/festival.jpg" alt="上元夜庭院赏灯" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>节日怎么来的</h3>
+                        <p>腊祭怎么变成过年，上元的灯从哪里来，端午除了粽子还有什么讲究。按时间顺序排，一节一节往下读。</p>
+                        <a href="festival.html" class="card-link">读这一页</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <div class="card-media">
+                        <img src="images/poetry.jpg" alt="案头笔砚与卷轴" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>六首诗里的节日</h3>
+                        <p>四首唐、两首宋，都是公有领域的原文。点开卡片看赏析，也能按朝代筛。诗句竖着排，照着旧诗笺的样子。</p>
+                        <a href="poetry.html" class="card-link">读这一页</a>
+                    </div>
+                </article>
+
+                <article class="card reveal">
+                    <div class="card-media">
+                        <img src="images/g3.jpg" alt="元宵灯会夜色" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <h3>六张画，一年</h3>
+                        <p>从清明的新柳到冬至的雪，画的是热闹散场前后最安静的一会儿。点开能放大，也能顺手听一段古琴。</p>
+                        <a href="gallery.html" class="card-link">读这一页</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 数据一览表 ==================== -->
+    <section class="data-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">八个日子，一张表</h2>
+                <p class="section-sub">时间、叫法和当天最要紧的事</p>
+            </div>
+
+            <div class="table-wrap">
+                <table class="data-table">
+                    <caption>表 1　传统主要节日对照（农历日期取通行说法，清明、冬至按公历算）</caption>
+                    <colgroup>
+                        <col style="width:16%">
+                        <col style="width:18%">
+                        <col style="width:22%">
+                        <col style="width:44%">
+                    </colgroup>
+                    <thead>
+                        <tr>
+                            <th>节日</th>
+                            <th>农历时间</th>
+                            <th>常见别称</th>
+                            <th>核心习俗</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>春节</td>
+                            <td>正月初一</td>
+                            <td>过年、岁首</td>
+                            <td>贴春联、守岁、拜年、吃年夜饭、放爆竹</td>
+                        </tr>
+                        <tr>
+                            <td>元宵节</td>
+                            <td>正月十五</td>
+                            <td>上元节、灯节</td>
+                            <td>赏灯、猜灯谜、吃汤圆、舞龙舞狮</td>
+                        </tr>
+                        <tr>
+                            <td>清明节</td>
+                            <td>公历 4 月 5 日前后</td>
+                            <td>踏青节、寒食</td>
+                            <td>扫墓祭祖、踏青插柳、放风筝</td>
+                        </tr>
+                        <tr>
+                            <td>端午节</td>
+                            <td>五月初五</td>
+                            <td>端阳节、龙舟节</td>
+                            <td>赛龙舟、吃粽子、挂艾草、佩香囊</td>
+                        </tr>
+                        <tr>
+                            <td>七夕节</td>
+                            <td>七月初七</td>
+                            <td>乞巧节、女儿节</td>
+                            <td>穿针乞巧、拜织女、观星</td>
+                        </tr>
+                        <tr>
+                            <td>中秋节</td>
+                            <td>八月十五</td>
+                            <td>团圆节、八月节</td>
+                            <td>赏月、吃月饼、燃灯、走月亮</td>
+                        </tr>
+                        <tr>
+                            <td>重阳节</td>
+                            <td>九月初九</td>
+                            <td>登高节、老人节</td>
+                            <td>登高、插茱萸、饮菊花酒、敬老</td>
+                        </tr>
+                        <tr>
+                            <td>冬至</td>
+                            <td>公历 12 月 22 日前后</td>
+                            <td>亚岁、冬节</td>
+                            <td>吃饺子或汤圆、祭祖、数九</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 音频 ==================== -->
+    <section class="media-section" id="demoArea">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">一段琴</h2>
+                <p class="section-sub">一段十八秒的古琴示范，戴耳机听更清楚</p>
+            </div>
+
+            <!-- 音频：带降级文字 -->
+            <div class="media-box reveal">
+                <h3>先听一段</h3>
+                <p class="media-note">一段十八秒的古琴示范音频，戴耳机听更清楚。</p>
+                <audio controls preload="metadata" src="audio/guqin.mp3">
+                    这台设备上的浏览器放不了 audio，可以直接下载
+                    <a href="audio/guqin.mp3">audio/guqin.mp3</a> 来听。
+                </audio>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== 订阅表单 ==================== -->
+    <section class="form-section">
+        <div class="container">
+            <div class="section-head">
+                <h2 class="section-title">节气提醒</h2>
+                <p class="section-sub">留个邮箱，节气到了发一封很短的邮件</p>
+            </div>
+
+            <form class="form-card" id="subscribeForm" novalidate>
+                <!-- 姓名 -->
+                <div class="form-row required">
+                    <label for="subName">怎么称呼你</label>
+                    <input type="text" id="subName" name="name" placeholder="写个名字，方便称呼">
+                    <span class="form-error"></span>
+                </div>
+
+                <!-- 邮箱 -->
+                <div class="form-row required">
+                    <label for="subEmail">邮箱地址</label>
+                    <input type="email" id="subEmail" name="email" placeholder="name@example.com">
+                    <span class="form-error"></span>
+                </div>
+
+                <!-- 下拉选择 -->
+                <div class="form-row">
+                    <label for="subTopic">想看哪一块</label>
+                    <select id="subTopic" name="topic">
+                        <option value="festival">节日习俗</option>
+                        <option value="poetry">诗词赏析</option>
+                        <option value="food">节日食俗</option>
+                        <option value="craft">非遗手作</option>
+                    </select>
+                </div>
+
+                <!-- 多行文本 -->
+                <div class="form-row">
+                    <label for="subMsg">想说点什么（可不填）</label>
+                    <textarea id="subMsg" name="message" placeholder="比如：多讲讲重阳节的讲究"></textarea>
+                </div>
+
+                <!-- 复选框 -->
+                <div class="form-row required">
+                    <div class="check-row">
+                        <input type="checkbox" id="subAgree" name="agree">
+                        <label for="subAgree" style="margin:0;">我知道这个邮箱只用来收节气提醒，不作别用</label>
+                    </div>
+                    <span class="form-error"></span>
+                </div>
+
+                <!-- 提交 -->
+                <div class="form-row" style="text-align:center;margin-bottom:0;">
+                    <button type="submit" class="btn btn-primary">提交</button>
+                </div>
+                <p class="form-tip"></p>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- ==================== 统一页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4>版权声明</h4>
+                <p>© 2026 华夏岁时 Hua Xia Sui Shi<br>保留所有权利。</p>
+                <p>文字内容参考通行的岁时民俗资料整理，图片为本站原创插画，未经许可请勿商用。</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <p>姓名：李长星</p>
+                <p>班级：2026 级计算机科学与技术 18 班</p>
+                <p>分工：选题策划、页面设计、前端实现、素材绘制</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>邮箱：<a href="mailto:lchangxing@example.com">lchangxing@example.com</a></p>
+                <p>电话：<a href="tel:13800000000">138-0000-0000</a></p>
+                <p>项目地址：<a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a></p>
+                <h4 style="margin-top:16px;">站点地图</h4>
+                <ul class="footer-sitemap">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="festival.html">节日起源</a></li>
+                    <li><a href="poetry.html">诗词赏析</a></li>
+                    <li><a href="gallery.html">影像馆</a></li>
+                                        <li><a href="about.html">关于本站</a></li>
+                    <li><a href="project.html">项目介绍</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            本网站为 Web 前端开发课程期末考核作品，非商业用途，不使用任何第三方框架。站点根目录 ai.txt 收录全部生成提示词。
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" aria-label="返回页面顶部">↑</button>
+
+    <!-- 全站脚本 -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

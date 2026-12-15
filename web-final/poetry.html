@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="诗词里的岁时：选读唐宋诗人笔下的元日、清明、端午、中秋与重阳。">
+    <meta name="author" content="李长星">
+    <title>诗词里的岁时 · 华夏岁时</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ==================== 顶部导航 ==================== -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <div class="logo">
+                <span class="logo-cn">华夏岁时</span>
+                <span class="logo-en">Hua Xia Sui Shi</span>
+            </div>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="festival.html">节日起源</a></li>
+                <li><a href="poetry.html" class="active">诗词赏析</a></li>
+                <li><a href="gallery.html">影像馆</a></li>
+                <li><a href="about.html">关于本站</a></li>
+                <li><a href="project.html">项目介绍</a></li>
+                <li>
+                    <form class="nav-search" action="index.html" method="get">
+                        <input type="text" name="kw" placeholder="搜索节气 / 节日" aria-label="站内搜索">
+                        <button type="submit">搜索</button>
+                    </form>
+                </li>
+            </ul>
+
+            <button class="nav-toggle" aria-label="展开导航菜单" aria-expanded="false">
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+
+    <!-- ==================== 页面标题区 ==================== -->
+    <section class="page-banner">
+        <div class="container">
+            <h1>六首诗里的节日</h1>
+            <p>四首唐，两首宋。点开看赏析</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <nav class="breadcrumb" aria-label="面包屑导航">
+            <a href="index.html">首页</a>
+            <span>诗词赏析</span>
+        </nav>
+    </div>
+
+
+    <div class="container">
+
+        <!-- ==================== 筛选栏（表单控件） ==================== -->
+        <form class="filter-bar" onsubmit="return false;">
+            <label for="dynastyFilter" style="font-size:14px;color:#5C5C5C;">只按朝代看：</label>
+            <select id="dynastyFilter">
+                <option value="all">全部六首</option>
+                <option value="唐">唐代（四首）</option>
+                <option value="宋">宋代（两首）</option>
+            </select>
+            <span style="font-size:12px;color:#5C5C5C;">选完立刻变，不用刷新页面</span>
+        </form>
+
+
+        <!-- ==================== 诗词网格 ==================== -->
+        <div class="poem-grid">
+
+            <!-- 1. 元日 · 王安石（宋） -->
+            <article class="poem-card reveal" data-dynasty="宋" data-title="元日"
+                data-author="王安石 · 宋"
+                data-analysis="写这首诗的时候王安石刚当上宰相，正推新法。四句全是过年当天的动作：爆竹、屠苏酒、换桃符，一句比一句开阔，最后落在「新」字上，跟他那会儿的心气是合的。所以读它别只当一首喜庆诗，得看是谁在什么时候写的。">
+                <div class="poem-text">爆竹声中一岁除<br>春风送暖入屠苏<br>千门万户曈曈日<br>总把新桃换旧符</div>
+                <div class="poem-meta">
+                    <span class="poem-title">元日</span>
+                    <span class="poem-author">王安石 · 宋</span>
+                </div>
+            </article>
+
+            <!-- 2. 清明 · 杜牧（唐） -->
+            <article class="poem-card reveal" data-dynasty="唐" data-title="清明"
+                data-author="杜牧 · 唐"
+                data-analysis="前半压得低：雨、行人、断魂，气氛有点闷。第三句忽然拐个弯，问一句酒家在哪儿，牧童随手一指，画面立时亮起来。二十八个字，情绪从冷走到暖，转折全在那一指上。">
+                <div class="poem-text">清明时节雨纷纷<br>路上行人欲断魂<br>借问酒家何处有<br>牧童遥指杏花村</div>
+                <div class="poem-meta">
+                    <span class="poem-title">清明</span>
+                    <span class="poem-author">杜牧 · 唐</span>
+                </div>
+            </article>
+
+            <!-- 3. 端午 · 文秀（唐） -->
+            <article class="poem-card reveal" data-dynasty="唐" data-title="端午"
+                data-author="文秀 · 唐"
+                data-analysis="这首不像写景，更像发议论。开头先问：端午到底因谁而起？自己答：都为屈原。后两句才是狠话——楚江那么大，也洗不掉一个直臣的冤。写端午却不提粽子和龙舟，专挑屈原说，立意就高一截。">
+                <div class="poem-text">节分端午自谁言<br>万古传闻为屈原<br>堪笑楚江空渺渺<br>不能洗得直臣冤</div>
+                <div class="poem-meta">
+                    <span class="poem-title">端午</span>
+                    <span class="poem-author">文秀 · 唐</span>
+                </div>
+            </article>
+
+            <!-- 4. 十五夜望月 · 王建（唐） -->
+            <article class="poem-card reveal" data-dynasty="唐" data-title="十五夜望月寄杜郎中"
+                data-author="王建 · 唐"
+                data-analysis="前两句没写人，只写地白、栖鸦、冷露、湿桂，可处处是人站在院里才有的感受。第三句一转，「人尽望」把一个人的中秋变成所有人的中秋；末句不答，把话留给读的人自己填。">
+                <div class="poem-text">中庭地白树栖鸦<br>冷露无声湿桂花<br>今夜月明人尽望<br>不知秋思落谁家</div>
+                <div class="poem-meta">
+                    <span class="poem-title">十五夜望月</span>
+                    <span class="poem-author">王建 · 唐</span>
+                </div>
+            </article>
+
+            <!-- 5. 九月九日忆山东兄弟 · 王维（唐） -->
+            <article class="poem-card reveal" data-dynasty="唐" data-title="九月九日忆山东兄弟"
+                data-author="王维 · 唐"
+                data-analysis="王维写这首才十七岁，人一个人在长安。前两句直说孤单，「每逢佳节倍思亲」后来成了挂在嘴边的话。后两句反过来写：兄弟们登高插茱萸，一数少了一个。从对面下笔，比自己喊想家要重。">
+                <div class="poem-text">独在异乡为异客<br>每逢佳节倍思亲<br>遥知兄弟登高处<br>遍插茱萸少一人</div>
+                <div class="poem-meta">
+                    <span class="poem-title">九月九日忆山东兄弟</span>
+                    <span class="poem-author">王维 · 唐</span>
+                </div>
+            </article>
+
+            <!-- 6. 生查子 · 元夕 · 欧阳修（宋） -->
+            <article class="poem-card reveal" data-dynasty="宋" data-title="生查子 · 元夕"
+                data-author="欧阳修 · 宋"
+                data-analysis="上下片对着写。去年元夜：灯亮得像白天、月上了柳梢、人约在黄昏后，热闹里带甜。今年元夜：灯还是那灯，月还是那月，人没了。同样的景，差了一年，怅惘就出来了。这首的作者学界一直有争议，也有人说是朱淑真，这里按通行本署欧阳修。">
+                <div class="poem-text">去年元夜时<br>花市灯如昼<br>月上柳梢头<br>人约黄昏后<br>今年元夜时<br>月与灯依旧<br>不见去年人<br>泪湿春衫袖</div>
+                <div class="poem-meta">
+                    <span class="poem-title">生查子 · 元夕</span>
+                    <span class="poem-author">欧阳修 · 宋</span>
+                </div>
+            </article>
+
+        </div>
+
+
+        <!-- ==================== 赏析栏（点击卡片后显示） ==================== -->
+        <div class="analysis-panel" id="analysisPanel">
+            点上面任意一张诗笺，赏析就显示在这里。
+        </div>
+
+    </div>
+
+
+    <!-- ==================== 统一页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h4>版权声明</h4>
+                <p>© 2026 华夏岁时 Hua Xia Sui Shi<br>保留所有权利。</p>
+                <p>诗词原文为公有领域古典作品，赏析文字为本站原创，图片为本站原创插画。</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>制作人员</h4>
+                <p>姓名：李长星</p>
+                <p>班级：2026 级计算机科学与技术 18 班</p>
+                <p>分工：选题策划、页面设计、前端实现、素材绘制</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>联系方式</h4>
+                <p>邮箱：<a href="mailto:lchangxing@example.com">lchangxing@example.com</a></p>
+                <p>电话：<a href="tel:13800000000">138-0000-0000</a></p>
+                <p>项目地址：<a href="https://github.com/yourname/huaxia-suishi" target="_blank" rel="noopener">GitHub 仓库</a></p>
+                <h4 style="margin-top:16px;">站点地图</h4>
+                <ul class="footer-sitemap">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="festival.html">节日起源</a></li>
+                    <li><a href="poetry.html">诗词赏析</a></li>
+                    <li><a href="gallery.html">影像馆</a></li>
+                                        <li><a href="about.html">关于本站</a></li>
+                    <li><a href="project.html">项目介绍</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            本网站为 Web 前端开发课程期末考核作品，非商业用途，不使用任何第三方框架。站点根目录 ai.txt 收录全部生成提示词。
+        </div>
+    </footer>
+
+    <button id="backToTop" aria-label="返回页面顶部">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
